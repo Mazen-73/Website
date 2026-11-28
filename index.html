@@ -87,7 +87,7 @@ h2{font-size:clamp(34px,6vw,60px);font-weight:900;font-variation-settings:'wdth'
 .card:nth-child(even){border-radius:28px 56px 28px 56px}
 .card:hover{border-radius:28px 56px 28px 56px;transform:translateY(-6px)}
 .card:nth-child(even):hover{border-radius:56px 28px 56px 28px}
-.tas{--bg:#2B1E02;--fg:#E6D1A5}.cash{--bg:#1E4F2C;--fg:#A8F2DC}
+.tas{--bg:#2B1E02;--fg:#E6D1A5}.cash{--bg:#1E4F2C;--fg:#81D494}
 .head{display:flex;align-items:center;gap:16px;min-width:0}
 .pl{width:84px;height:84px;flex:none;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px color-mix(in srgb,var(--fg) 28%,transparent);transition:border-radius .6s var(--spring)}
 .card:hover .pl{border-radius:34%}
@@ -197,10 +197,10 @@ img{max-width:100%}
       <div class="cookie"><span class="ic" style="font-size:32px;width:32px;height:32px">mail</span></div>
       <h2 style="margin:0" data-t="contactTitle">Contact me</h2>
       <p data-t="contactSubtitle"></p>
-      <div class="email" id="email">mazenabdelhay73@gmail.com</div>
+      <div class="email" id="email">mazen.73.contact@gmail.com</div>
       <div class="group">
         <button class="btn tonal" id="copy"><span class="ic" id="copy-i">content_copy</span><span id="copy-t" data-t="contactCopyBtn">Copy email</span></button>
-        <a class="btn" target="_blank" rel="noopener noreferrer" href="https://mail.google.com/mail/?view=cm&fs=1&to=mazenabdelhay73@gmail.com"><span class="ic">send</span><span data-t="contactGmailBtn">Open in Gmail</span></a>
+        <a class="btn" target="_blank" rel="noopener noreferrer" href="https://mail.google.com/mail/?view=cm&fs=1&to=mazen.73.contact@gmail.com"><span class="ic">send</span><span data-t="contactGmailBtn">Open in Gmail</span></a>
       </div>
     </div>
   </section>
@@ -239,16 +239,16 @@ const projects=[
   tags:['Android Studio','Kotlin','Material 3 Expressive'],url:'https://github.com/Mazen-73/tasbeeh',v:'v8.2.0',logo:'assets/tasbeeh.png'},
  {cls:'cash',tEN:'Cashy',tAR:'كاشي',dEN:'Cashy helps you control your finances with ease. Track daily expenses and income accurately and get a clear financial overview in a modern Material 3 Expressive interface.',
   dAR:'تطبيق كاشي رفيقك اليومي للتحكم في أموالك بسهولة. تتبع مصاريفك ودخلك بدقة واحصل على رؤية مالية واضحة عبر واجهة Material 3 Expressive.',
-  wnEN:'Spanish language support, editable transaction dates, a redesigned updates screen, smoother analytics, and refined light mode colors.',
-  wnAR:'دعم كامل للغة الإسبانية، وإمكانية تعديل تاريخ المعاملة، وإعادة تصميم شاشة التحديثات، وتحسين حركة شاشة التحليلات، وتحسين ألوان الوضع الفاتح.',
-  tags:['Android Studio','Kotlin','SQLite'],url:'https://github.com/Mazen-73/cashy',v:'v7.0.0',logo:'assets/cashy.png'}
+  wnEN:'Brand-new onboarding screen for a smoother first-time setup, redesigned Categories screen and dialogs, redesigned share images and enhanced app colors, major PIN screen security fixes, fixed transaction import errors, improved Arabic currency display, and Analytics fixes with general improvements.',
+  wnAR:'شاشة ترحيب (Onboarding) جديدة بالكامل لتجربة إعداد أسهل، وإعادة تصميم شاشة التصنيفات وكل النوافذ، وإعادة تصميم صور المشاركة وتحسين ألوان التطبيق، وإصلاحات أمنية مهمة في شاشة الرقم السري، وإصلاح أخطاء استيراد المعاملات وتحسين عرض العملات بالعربية، وإصلاحات في شاشة التحليلات مع تحسينات عامة.',
+  tags:['Android Studio','Kotlin','SQLite'],url:'https://github.com/Mazen-73/cashy',v:'v8.0.0',logo:'assets/cashy.png'}
 ];
 const GH=`<svg class="ic gh" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12.297c0-6.627-5.373-12-12-12"/></svg>`;
 const root = document.documentElement;
 const $ = sel => document.querySelector(sel);
 const ico = name => `<span class="ic">${name}</span>`;
 
-const EMAIL = 'mazenabdelhay73@gmail.com';
+const EMAIL = 'mazen.73.contact@gmail.com';
 const FALLBACK_LOGO = 'assets/logo.png';
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
